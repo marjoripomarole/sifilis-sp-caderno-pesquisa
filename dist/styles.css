@@ -168,3 +168,30 @@
 #gsp-egestor{max-height:none}
 #grandesp td.gsp-zero{color:#b3261e}
 .gsp-h3{font-size:16px;margin:22px 0 6px}
+
+
+/* --- 06 Cascata & Modelos (07 dez 2026) --- */
+#cascata .note{margin-bottom:22px}
+#cascata th button{all:unset;cursor:pointer;display:inline-flex;gap:4px;width:100%}
+#cascata th.num,#cascata th.num button{text-align:right;justify-content:flex-end}
+#cascata th[aria-sort=descending] button::after{content:"↓"}
+#cascata th[aria-sort=ascending] button::after{content:"↑"}
+#cascata tr.norte td:first-child{font-weight:650;color:var(--navy)}
+#cascata tr.cas-mun-row td{background:#f1f6f9;font-weight:650;color:var(--navy);border-top:2px solid #bacbd7}
+#cascata tr.cas-sig-good td{background:#eef8f5}
+#cascata tr.cas-sig-bad td{background:#fdf2ef}
+#cascata tr.cas-sig-info td{background:#f0f6fb}
+#cascata tr.cas-ref td{color:var(--muted)}
+.cas-table-full{max-height:none}
+.cas-bar{display:block;min-width:120px}
+.cas-select-wide{max-width:520px;margin:10px 0 8px}
+.cas-fig-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:12px}
+.cas-fig-card{margin:0;padding:18px;display:flex;flex-direction:column}
+.cas-fig-card h3{font-size:16px;margin:0 0 8px}
+.cas-fig-links{display:flex;gap:6px;flex-wrap:wrap;flex:none}
+.cas-fig-thumb{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;margin-top:8px}
+.cas-fig-thumb img{width:100%;height:auto;display:block}
+.cas-actions-grid{margin-top:16px}
+.cas-actions-grid p{font-size:14px;line-height:1.65}
+#cascata .gsp-controles button:disabled{opacity:.4;cursor:not-allowed}
+@media(max-width:1100px){.cas-fig-grid{grid-template-columns:1fr}}

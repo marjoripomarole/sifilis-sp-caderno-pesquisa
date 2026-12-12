@@ -22,6 +22,16 @@ Código em https://github.com/marjoripomarole/sifilis-sp-caderno-pesquisa. Até 
 - “Fontes de dados” passou a ser a aba 06.
 - Na mesma tarde a aba ganhou **2024** (casos dos microdados do SINAN, coleta de 24/09/2026, e nascidos vivos do SINASC 2024) e a tabela do **e-Gestor** com equipes eSF e cobertura da atenção básica de Barueri, Cajamar, Carapicuíba, Mauá e Osasco em dezembro de 2014 a 2020. O texto deixou de afirmar que as equipes desses municípios voltaram em 2020: o relatório do Ministério não confirma.
 
+## Atualização de 07/12/2026
+
+- Nova aba **06 Cascata & Modelos (`#cascata`)**, em `dist/cascata.js`, `dist/cascata.json` e `dist/figuras/` (4 figuras em PNG 300 DPI + SVG vetorial):
+  - **Etapa 2 (painel longitudinal 26 STS, 2018–2025 e 2015–2025):** seletor `Poisson QML FE` vs. `NB2 FE` (erros clusterizados por STS + interação `ESF × IPVS 2022`).
+  - **Etapa 3 (corte transversal 2025, `NB2 HC1`):** seletor `26 STS` / `23 STS`, `TISC` / `Razão SC/SG` e 7 especificações de ajuste, incluindo o **IPVS 2022 oficial (Fundação Seade / Censo IBGE 2022, 96/96 distritos pareados)**.
+  - **Etapa 4 (SINAN individual 2018–2024, `DT_DIAG`):** seletor de 8 modelos de Poisson com variância robusta (`45.873` gestantes e `7.071` SC, sem `TRA_ESQUEM` como preditor para evitar circularidade).
+  - **Tabela ordenável das 26 STS + Município (2025 + IPVS 2022)**, galeria com download das 4 figuras (`fig1`–`fig4`) e matriz com as 4 recomendações práticas para o SUS.
+- `scripts/build_cascata.py` reconstrói `dist/cascata.json` e sincroniza `dist/figuras/` a partir dos CSVs de análise.
+- “Fontes de dados” passou a ser a aba 07.
+
 ## Para publicar de novo
 
 ```

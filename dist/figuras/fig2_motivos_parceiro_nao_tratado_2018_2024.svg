@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="955.092219pt" height="460.673359pt" viewBox="0 0 955.092219 460.673359" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T09:16:29.484548</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.673359 
+L 955.092219 460.673359 
+L 955.092219 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 198.8785 111.200886 
+L 434.571004 111.200886 
+L 434.571004 83.82942 
+L 198.8785 83.82942 
+z
+" clip-path="url(#p079b497b9a)" style="fill: #1b3b5f; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 434.571004 111.200886 
+L 643.446028 111.200886 
+L 643.446028 83.82942 
+L 434.571004 83.82942 
+z
+" clip-path="url(#p079b497b9a)" style="fill: #64748b; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 643.446028 111.200886 
+L 779.461876 111.200886 
+L 779.461876 83.82942 
+L 643.446028 83.82942 
+z
+" clip-path="url(#p079b497b9a)" style="fill: #c84b31; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 779.461876 111.200886 
+L 801.458236 111.200886 
+L 801.458236 83.82942 
+L 779.461876 83.82942 
+z
+" clip-path="url(#p079b497b9a)" style="fill: #008080; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #ffffff" x="316.724752" y="100.053778" transform="rotate(-0 316.724752 100.053778)">39,1%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #ffffff" x="539.008516" y="100.053778" transform="rotate(-0 539.008516 100.053778)">34,7%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #ffffff" x="711.453952" y="100.053778" transform="rotate(-0 711.453952 100.053778)">22,6%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #008080" x="790.460056" y="77.404858" transform="rotate(-0 790.460056 77.404858)">3,6%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="198.8785" y="64.256" transform="rotate(-0 198.8785 64.256)">Síntese por macrogrupo de acionabilidade no SUS (100% das gestantes com parceiro não tratado)</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_6">
+     <path d="M 219.230383 130.985256 
+L 235.430383 130.985256 
+L 235.430383 125.315256 
+L 219.230383 125.315256 
+z
+" style="fill: #1b3b5f"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 8.1px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="241.910383" y="130.985256" transform="rotate(-0 241.910383 130.985256)">Vínculo rompido</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 323.887445 130.985256 
+L 340.087445 130.985256 
+L 340.087445 125.315256 
+L 323.887445 125.315256 
+z
+" style="fill: #64748b"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 8.1px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="346.567445" y="130.985256" transform="rotate(-0 346.567445 130.985256)">Registro / seguimento incompleto</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 499.418242 130.985256 
+L 515.618242 130.985256 
+L 515.618242 125.315256 
+L 499.418242 125.315256 
+z
+" style="fill: #c84b31"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 8.1px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="522.098242" y="130.985256" transform="rotate(-0 522.098242 130.985256)">Serviço / adesão (acionável na UBS)</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 684.69182 130.985256 
+L 700.89182 130.985256 
+L 700.89182 125.315256 
+L 684.69182 125.315256 
+z
+" style="fill: #008080"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 8.1px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="707.37182" y="130.985256" transform="rotate(-0 707.37182 130.985256)">Critério sorológico</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 198.8785 378.72 
+L 801.5185 378.72 
+L 801.5185 168.321518 
+L 198.8785 168.321518 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 198.8785 378.72 
+L 198.8785 168.321518 
+" clip-path="url(#pddcf49db08)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m638722afe4" d="M 0 0 
+L 0 3.5 
+" style="stroke: #1e293b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m638722afe4" x="198.8785" y="378.72" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1e293b" x="198.8785" y="393.318437" transform="rotate(-0 198.8785 393.318437)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 325.750079 378.72 
+L 325.750079 168.321518 
+" clip-path="url(#pddcf49db08)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m638722afe4" x="325.750079" y="378.72" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1e293b" x="325.750079" y="393.318437" transform="rotate(-0 325.750079 393.318437)">10%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 452.621658 378.72 
+L 452.621658 168.321518 
+" clip-path="url(#pddcf49db08)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m638722afe4" x="452.621658" y="378.72" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1e293b" x="452.621658" y="393.318437" transform="rotate(-0 452.621658 393.318437)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 579.493237 378.72 
+L 579.493237 168.321518 
+" clip-path="url(#pddcf49db08)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m638722afe4" x="579.493237" y="378.72" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1e293b" x="579.493237" y="393.318437" transform="rotate(-0 579.493237 393.318437)">30%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 706.364816 378.72 
+L 706.364816 168.321518 
+" clip-path="url(#pddcf49db08)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m638722afe4" x="706.364816" y="378.72" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1e293b" x="706.364816" y="393.318437" transform="rotate(-0 706.364816 393.318437)">40%</text>
+     </g>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1e293b" x="500.1985" y="407.0115" transform="rotate(-0 500.1985 407.0115)">Proporção entre gestantes com parceiro não tratado (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <defs>
+       <path id="m828f179f9d" d="M 0 0 
+L -3.5 0 
+" style="stroke: #1e293b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m828f179f9d" x="198.8785" y="359.679024" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 9.4px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #1e293b" x="191.8785" y="363.250289" transform="rotate(-0 191.8785 363.250289)">Não foi comunicado/convocado à US</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m828f179f9d" x="198.8785" y="330.959602" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 9.4px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #1e293b" x="191.8785" y="334.610915" transform="rotate(-0 191.8785 334.610915)">Sorologia não reagente</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m828f179f9d" x="198.8785" y="302.240181" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 9.4px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #1e293b" x="191.8785" y="305.811446" transform="rotate(-0 191.8785 305.811446)">Convocado à US, recusou tratamento</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m828f179f9d" x="198.8785" y="273.520759" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 9.4px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #1e293b" x="191.8785" y="277.280025" transform="rotate(-0 191.8785 277.280025)">Convocado à US, não compareceu</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m828f179f9d" x="198.8785" y="244.801338" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 9.4px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #1e293b" x="191.8785" y="248.45265" transform="rotate(-0 191.8785 248.45265)">Campo não preenchido (em branco)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m828f179f9d" x="198.8785" y="216.081916" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 9.4px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #1e293b" x="191.8785" y="219.653182" transform="rotate(-0 191.8785 219.653182)">Outro motivo (DSMOTIVO)*</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m828f179f9d" x="198.8785" y="187.362494" style="fill: #1e293b; stroke: #1e293b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 9.4px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #1e293b" x="191.8785" y="190.93376" transform="rotate(-0 191.8785 190.93376)">Sem contato com a gestante</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_11">
+    <path d="M 198.8785 369.156433 
+L 238.969919 369.156433 
+L 238.969919 350.201614 
+L 198.8785 350.201614 
+z
+" clip-path="url(#pddcf49db08)" style="fill: #c84b31; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 198.8785 340.437011 
+L 245.186626 340.437011 
+L 245.186626 321.482193 
+L 198.8785 321.482193 
+z
+" clip-path="url(#pddcf49db08)" style="fill: #008080; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 198.8785 311.71759 
+L 256.985683 311.71759 
+L 256.985683 292.762771 
+L 198.8785 292.762771 
+z
+" clip-path="url(#pddcf49db08)" style="fill: #c84b31; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 198.8785 282.998168 
+L 387.029052 282.998168 
+L 387.029052 264.04335 
+L 198.8785 264.04335 
+z
+" clip-path="url(#pddcf49db08)" style="fill: #c84b31; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 198.8785 254.278747 
+L 387.663409 254.278747 
+L 387.663409 235.323928 
+L 198.8785 235.323928 
+z
+" clip-path="url(#pddcf49db08)" style="fill: #64748b; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 198.8785 225.559325 
+L 449.830483 225.559325 
+L 449.830483 206.604507 
+L 198.8785 206.604507 
+z
+" clip-path="url(#pddcf49db08)" style="fill: #64748b; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 198.8785 196.839904 
+L 695.073245 196.839904 
+L 695.073245 177.885085 
+L 198.8785 177.885085 
+z
+" clip-path="url(#pddcf49db08)" style="fill: #1b3b5f; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 198.8785 378.72 
+L 198.8785 168.321518 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 198.8785 378.72 
+L 801.5185 378.72 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="247.216572" y="362.107274" transform="rotate(-0 247.216572 362.107274)">3,2%  (n = 749)</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="253.433279" y="333.387852" transform="rotate(-0 253.433279 333.387852)">3,6%  (n = 865)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="265.232336" y="304.668431" transform="rotate(-0 265.232336 304.668431)">4,6%  (n = 1.085)</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="395.275704" y="275.949009" transform="rotate(-0 395.275704 275.949009)">14,8%  (n = 3.510)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="395.910062" y="247.229588" transform="rotate(-0 395.910062 247.229588)">14,9%  (n = 3.524)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="458.077136" y="218.510166" transform="rotate(-0 458.077136 218.510166)">19,8%  (n = 4.683)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1e293b" x="703.319898" y="189.790744" transform="rotate(-0 703.319898 189.790744)">39,1%  (n = 9.260)</text>
+   </g>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 12.4px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1e293b" x="490.4785" y="25.484875" transform="rotate(-0 490.4785 25.484875)">Motivos registrados para o não tratamento da parceria sexual (SINAN-SG Capital, 2018–2024; n = 23.676)</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 7.7px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #475569" transform="translate(109.4545 434.025928)">Fonte: Microdados públicos SINAN-Gestante (residentes no Município de São Paulo, DT_DIAG 2018–2024, campo TPMOTPARC restrito a TRATPARC = Não).</text>
+   <text style="font-size: 7.7px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #475569" transform="translate(109.4545 443.232)">*No texto livre DSMOTIVO (TPMOTPARC = 6), predominam variações de 'sem informação/ignorado', além de registros pendentes ('CONVOCADO': 197; 'PARCEIRO CONVOCADO': 64) e 'PRIVADO DE LIBERDADE' (145).</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p079b497b9a">
+   <rect x="198.8785" y="68.256" width="602.64" height="50.495636"/>
+  </clipPath>
+  <clipPath id="pddcf49db08">
+   <rect x="198.8785" y="168.321518" width="602.64" height="210.398482"/>
+  </clipPath>
+ </defs>
+</svg>
