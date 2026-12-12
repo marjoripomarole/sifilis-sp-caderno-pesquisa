@@ -53,7 +53,7 @@
       <th scope="col" class="num">Parc. 7,2M em NR</th>
       <th scope="col" class="num">SC (n)</th>
       <th scope="col" class="num">SC/SG bruta</th>
-      <th scope="col" class="num">Ativa ≥ 1:16</th>
+      <th scope="col" class="num">SC/SG em ≥ 1:16</th>
       <th scope="col" class="num">RN vivo NR</th>
     </tr></thead><tbody>${D.vdrl_serie.map(r => {
       const isPart = r.ano === '2025';

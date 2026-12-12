@@ -32,6 +32,13 @@ Código em https://github.com/marjoripomarole/sifilis-sp-caderno-pesquisa. Até 
 - `scripts/build_cascata.py` reconstrói `dist/cascata.json` e sincroniza `dist/figuras/` a partir dos CSVs de análise.
 - “Fontes de dados” passou a ser a aba 07.
 
+## Atualização de 12/12/2026
+
+- A aba 06 recebeu a versão 2.1 da análise (commit das 16:06) (estratificação por título de VDRL, `HC3` exato, intervalo `DT_DIAG − TRA_DT`, nascidos vivos Seade 2025 e contratos de OSS; 5 figuras).
+- No mesmo dia o **texto da aba 06 foi revisto** depois de uma avaliação da direção da pesquisa: a aba passou a se apresentar como **análise exploratória**. Saíram as afirmações de "sobretratamento", "artefato", "estagnação da transmissão vertical" e de variação "dentro da mesma OSS", e o bloco de recomendações de conduta para o SUS deu lugar a "O que falta antes de qualquer recomendação" (confirmação fora da capital com pré-registro, leitura clínica, dados por STS, literatura). Tabelas e dados não mudaram.
+- As figuras 4 e 5 foram regeradas só com troca de títulos e anotações (`gerar_figuras_artigo2.py`, execução R0008 do livro de registro em `../ledger/`). A coluna "Ativa ≥ 1:16" da tabela de VDRL passou a se chamar "SC/SG em ≥ 1:16".
+- Na aba 07 (Fontes), a frase sobre a queda de `SC/SG` pós-2021 foi reescrita na mesma linha.
+
 ## Para publicar de novo
 
 ```

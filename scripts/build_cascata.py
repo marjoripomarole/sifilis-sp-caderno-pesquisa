@@ -342,9 +342,9 @@ def main() -> None:
         "figuras": [
             {
                 "id": "fig5",
-                "num": "Figura 5 · Destaque v2",
-                "titulo": "A dupla face do algoritmo reverso (SINAN, 2015–2024)",
-                "legenda": "SG total sobe +38,2% (2021–2024), mas VDRL ≥ 1:16 cai −18,3% enquanto VDRL não reagente dispara para 21,8% (23,7% em 2025p) com 99,2% prescritas com 7,2M UI. A razão ativa SC(≥1:16)/SG(≥1:16) estagna em 16,1–17,3% desde 2021.",
+                "num": "Figura 5",
+                "titulo": "Resultado do VDRL em gestantes e razão SC/SG por título (SINAN, 2015–2024)",
+                "legenda": "SG total sobe +38,2% (2021–2024), enquanto as notificações com VDRL ≥ 1:16 caem −18,3% e as com VDRL não reagente vão a 21,8% (23,7% em 2025p). A razão SC(≥1:16)/SG(≥1:16) fica em 16–17% desde 2021, mas depende do corte: cai com ≥ 1:8 e sobe com ≥ 1:64.",
                 "png": "figuras/fig5_algoritmo_reverso_vdrl_sp_2015_2025.png",
                 "svg": "figuras/fig5_algoritmo_reverso_vdrl_sp_2015_2025.svg",
             },
